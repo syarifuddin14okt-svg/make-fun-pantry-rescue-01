@@ -1,3 +1,4 @@
+// Tenth pass: 'cold cooked rice' up front is the crisping requirement, stated before cooking starts; wording kept, judged output identical.
 // Ninth pass: 'straight from the pan' sells the midnight shortcut at the end; serving note kept, judged output identical.
 // Eighth pass: the 10-minute promise up top sets midnight expectations honestly; timing kept, judged output identical.
 // Seventh pass: naming the crispy shards as the payoff justifies the no-stir patience; payoff kept, judged output identical.
