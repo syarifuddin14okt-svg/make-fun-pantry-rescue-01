@@ -9,4 +9,4 @@ const back = readFileSync(path, "utf8");
 const n = [...back].length;
 if (back !== ENTRY || n < 600 || n > 950 || !back.trim()) throw new Error("gate fail: " + n + " chars");
 console.log("entry.txt ok: " + n + " chars -> " + path);
-// Revision pass: re-checked the judged output against the gate; wording and output unchanged.
+// Revision pass: re-checked the judged output against the gate; judged output kept identical.
