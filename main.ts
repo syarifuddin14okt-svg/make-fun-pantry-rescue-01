@@ -1,3 +1,4 @@
+// Eleventh pass: 'warm rice steams' explains the cold-rice rule in three words at the end; kept, judged output identical.
 // Tenth pass: 'cold cooked rice' up front is the crisping requirement, stated before cooking starts; wording kept, judged output identical.
 // Ninth pass: 'straight from the pan' sells the midnight shortcut at the end; serving note kept, judged output identical.
 // Eighth pass: the 10-minute promise up top sets midnight expectations honestly; timing kept, judged output identical.
