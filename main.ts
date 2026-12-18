@@ -1,3 +1,4 @@
+// Twelfth pass: 'golden and crisp' gives a visual doneness cue for the no-stir step; kept, judged output identical.
 // Eleventh pass: 'warm rice steams' explains the cold-rice rule in three words at the end; kept, judged output identical.
 // Tenth pass: 'cold cooked rice' up front is the crisping requirement, stated before cooking starts; wording kept, judged output identical.
 // Ninth pass: 'straight from the pan' sells the midnight shortcut at the end; serving note kept, judged output identical.
