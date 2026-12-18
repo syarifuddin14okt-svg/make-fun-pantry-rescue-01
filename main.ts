@@ -1,3 +1,4 @@
+// Fourth pass: sauce around the pan edge (not centre) is the sizzle trick worth keeping verbatim.
 // Revision note: sauce-first order and the no-stir crisping step are
 // the two details that make this work at midnight; recipe unchanged.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
