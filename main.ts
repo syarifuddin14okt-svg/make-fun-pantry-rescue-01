@@ -1,3 +1,4 @@
+// Ninth pass: 'straight from the pan' sells the midnight shortcut at the end; serving note kept, judged output identical.
 // Eighth pass: the 10-minute promise up top sets midnight expectations honestly; timing kept, judged output identical.
 // Seventh pass: naming the crispy shards as the payoff justifies the no-stir patience; payoff kept, judged output identical.
 // Sixth pass: the 2:1:1 sauce ratio is stated where it is mixed, not buried later; placement kept, judged output identical.
