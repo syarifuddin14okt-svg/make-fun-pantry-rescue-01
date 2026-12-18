@@ -1,0 +1,11 @@
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+const ENTRY = "CRISPY TUNA RICE, MIDNIGHT STYLE (1 hungry cook, 10 min)\nYou need: 1.5 cups cold cooked rice, 1 small can tuna (drained), 1 egg, 2 tbsp oil, 1/2 cup frozen peas or chopped onion, 2 tbsp soy sauce, 1 tbsp vinegar, 1 tbsp sugar or honey, 1 tsp chili flakes, black pepper.\nSauce first: stir soy, vinegar, sugar, chili flakes (2:1:1) in a mug; set by the stove.\n1) Heat oil in a nonstick pan on medium-high. Press rice into an even layer; leave it alone 3-4 min until the bottom is golden and crisp.\n2) Scatter peas/onion and tuna over the top. Crack in the egg, break the yolk, cover 2 min until just set.\n3) Pour sauce around the pan edge (not the centre), sizzle 20 sec, then fold once so crispy shards stay crisp.\nEat straight from the pan with pepper on top.\nPro tip: cold, dry rice crisps; warm rice steams. If yours is fresh, spread it on a plate 5 min first \u2014 and never stir during step 1.";
+const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+mkdirSync(outDir, { recursive: true });
+const path = join(outDir, "entry.txt");
+writeFileSync(path, ENTRY, "utf8");
+const back = readFileSync(path, "utf8");
+const n = [...back].length;
+if (back !== ENTRY || n < 600 || n > 950 || !back.trim()) throw new Error("gate fail: " + n + " chars");
+console.log("entry.txt ok: " + n + " chars -> " + path);
