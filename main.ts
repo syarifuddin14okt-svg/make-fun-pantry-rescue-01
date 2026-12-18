@@ -1,3 +1,4 @@
+// Fifth pass: 'fold once' preserves the crispy shards the no-stir step created; that ordering stays untouched.
 // Fourth pass: sauce around the pan edge (not centre) is the sizzle trick worth keeping verbatim.
 // Revision note: sauce-first order and the no-stir crisping step are
 // the two details that make this work at midnight; recipe unchanged.
