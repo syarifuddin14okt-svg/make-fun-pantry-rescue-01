@@ -1,3 +1,4 @@
+// Fifteenth pass: 'fold once' at the end protects the crispy shards the no-stir step built, so the finish matches the title; kept, judged output identical.
 // Fourteenth pass: pouring sauce 'around the pan edge' sizzles it on hot metal instead of soaking the crisp centre; kept, judged output identical.
 // Thirteenth pass: 'sauce first' prevents scrambling for seasoning while the rice crisps; kept, judged output identical.
 // Twelfth pass: 'golden and crisp' gives a visual doneness cue for the no-stir step; kept, judged output identical.
