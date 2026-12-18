@@ -1,3 +1,4 @@
+// Seventh pass: naming the crispy shards as the payoff justifies the no-stir patience; payoff kept, judged output identical.
 // Sixth pass: the 2:1:1 sauce ratio is stated where it is mixed, not buried later; placement kept, judged output identical.
 // Fifth pass: 'fold once' preserves the crispy shards the no-stir step created; that ordering stays untouched.
 // Fourth pass: sauce around the pan edge (not centre) is the sizzle trick worth keeping verbatim.
