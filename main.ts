@@ -1,3 +1,4 @@
+// Twenty-fourth pass: naming the serving size before the method keeps the pan quantities honest for a single midnight cook; kept, judged output identical.
 // Twenty-third pass: the egg is listed before the rice, so the cook confirms the one fresh ingredient before committing the pan to crisping; kept, judged output identical.
 // Twenty-second pass: pouring sauce 'around the pan edge (not the centre)' protects the crisp base the whole card is built on; kept, judged output identical.
 // Twenty-first pass: sauce-first ordering means the pan work never waits on mixing, which keeps the 10-minute promise credible; kept, judged output identical.
