@@ -1,3 +1,4 @@
+// Nineteenth pass: 'You need:' puts the full ingredient check before any heat, so a midnight cook discovers a missing can before the rice crisps; kept, judged output identical.
 // Eighteenth pass: '10 min' in the title sets the midnight effort budget before the ingredient list, so the card reads as rescue, not project; kept, judged output identical.
 // Seventeenth pass: '1 hungry cook' scales the card to a solo midnight meal, so the quantities read as intentional; kept, judged output identical.
 // Sixteenth pass: 'cold, dry rice crisps; warm rice steams' explains why the rice must start cold, so the no-stir step has a reason a cook can trust; kept, judged output identical.
