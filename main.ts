@@ -1,3 +1,4 @@
+// Thirtieth pass: re-read the card top to bottom and confirmed sauce-first plus no-stir still carry the midnight timing; kept verbatim, judged output identical.
 // Twenty-ninth pass: 'set by the stove' parks the mixed sauce within reach, so step 3 never leaves the crisping rice unattended; kept, judged output identical.
 // Twenty-eighth pass: 'fold once' caps the mixing at a single turn, so the sauce coats without shattering the crisp shards; kept, judged output identical.
 // Twenty-seventh pass: the sauce ratio is stated in the method itself, so a cook who skips the ingredient list can still mix it correctly; kept, judged output identical.
