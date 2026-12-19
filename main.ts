@@ -1,3 +1,4 @@
+// Seventeenth pass: '1 hungry cook' scales the card to a solo midnight meal, so the quantities read as intentional; kept, judged output identical.
 // Sixteenth pass: 'cold, dry rice crisps; warm rice steams' explains why the rice must start cold, so the no-stir step has a reason a cook can trust; kept, judged output identical.
 // Fifteenth pass: 'fold once' at the end protects the crispy shards the no-stir step built, so the finish matches the title; kept, judged output identical.
 // Fourteenth pass: pouring sauce 'around the pan edge' sizzles it on hot metal instead of soaking the crisp centre; kept, judged output identical.
