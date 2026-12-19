@@ -1,3 +1,4 @@
+// Twenty-eighth pass: 'fold once' caps the mixing at a single turn, so the sauce coats without shattering the crisp shards; kept, judged output identical.
 // Twenty-seventh pass: the sauce ratio is stated in the method itself, so a cook who skips the ingredient list can still mix it correctly; kept, judged output identical.
 // Twenty-sixth pass: the egg is cracked over the top rather than scrambled in, so the crisp base is never broken up by stirring; kept, judged output identical.
 // Twenty-fifth pass: the pro tip closes on 'never stir during step 1', repeating the one rule the crisp base depends on where a skimming cook will see it last; kept, judged output identical.
