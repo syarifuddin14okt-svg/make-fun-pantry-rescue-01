@@ -1,3 +1,4 @@
+// Twenty-sixth pass: the egg is cracked over the top rather than scrambled in, so the crisp base is never broken up by stirring; kept, judged output identical.
 // Twenty-fifth pass: the pro tip closes on 'never stir during step 1', repeating the one rule the crisp base depends on where a skimming cook will see it last; kept, judged output identical.
 // Twenty-fourth pass: naming the serving size before the method keeps the pan quantities honest for a single midnight cook; kept, judged output identical.
 // Twenty-third pass: the egg is listed before the rice, so the cook confirms the one fresh ingredient before committing the pan to crisping; kept, judged output identical.
