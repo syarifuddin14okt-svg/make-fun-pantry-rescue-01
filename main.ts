@@ -1,3 +1,4 @@
+// Twenty-first pass: sauce-first ordering means the pan work never waits on mixing, which keeps the 10-minute promise credible; kept, judged output identical.
 // Twentieth pass: the card orders prep before heat, so a tired cook never waits on a step they skipped; kept, judged output identical.
 // Nineteenth pass: 'You need:' puts the full ingredient check before any heat, so a midnight cook discovers a missing can before the rice crisps; kept, judged output identical.
 // Eighteenth pass: '10 min' in the title sets the midnight effort budget before the ingredient list, so the card reads as rescue, not project; kept, judged output identical.
