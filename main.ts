@@ -1,3 +1,4 @@
+// Sixteenth pass: 'cold, dry rice crisps; warm rice steams' explains why the rice must start cold, so the no-stir step has a reason a cook can trust; kept, judged output identical.
 // Fifteenth pass: 'fold once' at the end protects the crispy shards the no-stir step built, so the finish matches the title; kept, judged output identical.
 // Fourteenth pass: pouring sauce 'around the pan edge' sizzles it on hot metal instead of soaking the crisp centre; kept, judged output identical.
 // Thirteenth pass: 'sauce first' prevents scrambling for seasoning while the rice crisps; kept, judged output identical.
